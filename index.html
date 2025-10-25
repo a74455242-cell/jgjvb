@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>نظام متابعة السلوك</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+      body {
+        font-family: 'Cairo', sans-serif;
+      }
+      @media print {
+        body * {
+          visibility: hidden;
+        }
+        #pledge-report-container, #pledge-report-container * {
+          visibility: visible;
+        }
+        #pledge-report-container {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+          height: 100%;
+          margin: 0;
+          padding: 1rem;
+          border: none;
+          box-shadow: none;
+        }
+        .no-print {
+            display: none !important;
+        }
+        @page {
+            size: A4;
+            margin: 20mm;
+        }
+      }
+    </style>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              '50': '#fdf2f2',
+              '100': '#fde8e8',
+              '200': '#fbd5d5',
+              '300': '#f8b4b4',
+              '400': '#f48686',
+              '500': '#e95d5d',
+              '600': '#d93737',
+              '700': '#b52727',
+              '800': '#932222',
+              '900': '#7b2121',
+              '950': '#410e0e',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
